@@ -1,0 +1,32 @@
+{
+  "updated_at": "YYYY-MM-DDThh:mm:ssZ",
+  "tickets": {
+    "T-EXAMPLE-FEATURE": {
+      "title": "テンプレート用サンプル機能",
+      "status": "Backlog",
+      "assignees": ["coder:TBD"],
+      "priority": "P1",
+      "due": null,
+      "dependencies": [],
+      "links": {
+        "requirements": [
+          "spec/overview/requirements.md#fr-xxx"
+        ],
+        "tickets": [
+          "state/tickets/T-EXAMPLE-FEATURE/index.md"
+        ],
+        "reports": [
+          "state/reports/T-EXAMPLE-FEATURE.md"
+        ],
+        "trace": [
+          "state/trace/T-EXAMPLE-FEATURE/"
+        ]
+      },
+      "tags": ["template"],
+      "status_history": [
+        "YYYY-MM-DD: Backlog"
+      ],
+      "notes": "実プロジェクトでは status と履歴を planner が管理する。"
+    }
+  }
+}
